@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+
+# Composer
+/vendor/
+composer.lock
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build / test artefacts
+/build/
+/coverage/
+phpunit.xml
+.phpunit.result.cache
+
+# Local runtime
+*.log
+/tmp/
+/cache/

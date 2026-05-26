@@ -1,0 +1,36 @@
+{
+    "name": "tecdynamics/entersoft-integration-examples",
+    "description": "Practical, production-tested patterns for integrating Entersoft Business Suite with e-commerce, B2B portals and custom PHP applications.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["entersoft", "erp", "integration", "soap", "woocommerce", "b2b", "greece", "uk"],
+    "homepage": "https://tecdynamics.co.uk/entersoft-integration",
+    "support": {
+        "issues": "https://github.com/tecdynamics/entersoft-integration-examples/issues",
+        "source": "https://github.com/tecdynamics/entersoft-integration-examples"
+    },
+    "authors": [
+        {
+            "name": "Tec-Dynamics",
+            "email": "info@tecdynamics.co.uk",
+            "homepage": "https://tecdynamics.co.uk",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-soap": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "TecDynamics\\Entersoft\\": "src/"
+        }
+    },
+    "scripts": {
+        "examples:connect": "php examples/01-connect/connect.php",
+        "examples:products": "php examples/02-fetch-products/fetch_products.php",
+        "examples:order": "php examples/03-create-order/create_order.php",
+        "examples:inventory": "php examples/04-inventory-sync/inventory_sync.php"
+    }
+}
